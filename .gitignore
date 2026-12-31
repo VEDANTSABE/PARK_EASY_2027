@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment secrets
+server/.env
+.env
+
+# Embedded local MongoDB data & binaries
+server/.mongodb-data/
+
+# Built frontend output (generated during deploy build)
+client/dist/
+
+# User-uploaded runtime files (keep seed folder)
+server/uploads/listings/*
+server/uploads/documents/*
+!server/uploads/listings/.gitkeep
+!server/uploads/documents/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+  "name": "smartpark",
+  "version": "1.0.0",
+  "description": "SmartPark – Smart Parking Management System connecting drivers with individual private parking owners and commercial parking businesses.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
